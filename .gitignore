@@ -1,0 +1,57 @@
+# Build artifacts
+build/
+output/
+*.img
+*.img.xz
+*.img.gz
+
+# Compiled files
+*.o
+*.so
+*.a
+*.ko
+*.mod.c
+*.cmd
+modules.order
+Module.symvers
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+tmp/
+*.tmp
+*.bak
+*.log
+
+# Package manager
+node_modules/
+__pycache__/
+*.pyc
+
+# Distribution packages
+*.deb
+*.rpm
+*.tar.gz
+*.tar.xz
+*.zip
+
+# Armbian build cache
+.tmp/
+cache/
+userpatches/.tmp/
+
+# Internal files
+docs/
+scripts/
