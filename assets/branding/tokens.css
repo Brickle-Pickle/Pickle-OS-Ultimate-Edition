@@ -1,0 +1,141 @@
+/* Pickle OS design tokens */
+/* Canonical color palette as CSS custom properties. */
+/* This is the single machine-readable source for the palette defined */
+/* in BRAND.md. The GTK theme built in phase 1 is derived from these values. */
+/* Light mode lives in :root. Dark mode overrides live under .theme-dark and */
+/* under the prefers-color-scheme media query. */
+
+:root {
+    /* Brand anchors */
+    --brand-indigo: #404382;
+    --brand-green: #c1db94;
+    --brand-gold: #d1c380;
+
+    /* Surfaces */
+    --surface-background: #f4f5fb;
+    --surface: #ffffff;
+    --surface-variant: #eaedf7;
+    --surface-dialog: #ffffff;
+    --surface-brand: #404382;
+
+    /* Text */
+    --text-primary: #1c1e33;
+    --text-secondary: #5a5d7a;
+    --text-disabled: #a2a4bc;
+    --text-on-brand: #f4f5fb;
+
+    /* Interactive */
+    --primary: #4a52b5;
+    --primary-hover: #3a4090;
+    --primary-active: #2f3578;
+    --on-primary: #ffffff;
+    --link: #4a52b5;
+    --link-hover: #3a4090;
+    --focus-ring: #6b73d6;
+    --secondary: #6e9f3e;
+    --secondary-hover: #5a8530;
+
+    /* State */
+    --success: #3e8e41;
+    --success-soft: #e4f1e4;
+    --warning: #c8932f;
+    --warning-soft: #f7efd9;
+    --error: #c8463c;
+    --error-soft: #f7e1df;
+    --info: #3e78c8;
+    --info-soft: #deeaf7;
+
+    /* Borders */
+    --border: #d8daea;
+    --border-strong: #c2c5dd;
+    --divider: #e7e9f4;
+}
+
+.theme-dark {
+    /* Brand anchors stay constant across modes */
+    --brand-indigo: #404382;
+    --brand-green: #c1db94;
+    --brand-gold: #d1c380;
+
+    /* Surfaces */
+    --surface-background: #16172a;
+    --surface: #1e2038;
+    --surface-variant: #282b47;
+    --surface-dialog: #222542;
+    --surface-brand: #404382;
+
+    /* Text */
+    --text-primary: #ecedf7;
+    --text-secondary: #a9acc9;
+    --text-disabled: #686b86;
+    --text-on-brand: #ecedf7;
+
+    /* Interactive */
+    --primary: #7c84e0;
+    --primary-hover: #9098e8;
+    --primary-active: #6a72ce;
+    --on-primary: #16172a;
+    --link: #9098e8;
+    --link-hover: #aeb4ef;
+    --focus-ring: #9098e8;
+    --secondary: #9cc96a;
+    --secondary-hover: #b0d785;
+
+    /* State */
+    --success: #6bbf6a;
+    --success-soft: #1f3320;
+    --warning: #e0b45c;
+    --warning-soft: #3a2f18;
+    --error: #e0685e;
+    --error-soft: #3a1f1d;
+    --info: #6b9fe0;
+    --info-soft: #1b2a3d;
+
+    /* Borders */
+    --border: #32355a;
+    --border-strong: #424675;
+    --divider: #2a2d4d;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not(.theme-light) {
+        /* Surfaces */
+        --surface-background: #16172a;
+        --surface: #1e2038;
+        --surface-variant: #282b47;
+        --surface-dialog: #222542;
+        --surface-brand: #404382;
+
+        /* Text */
+        --text-primary: #ecedf7;
+        --text-secondary: #a9acc9;
+        --text-disabled: #686b86;
+        --text-on-brand: #ecedf7;
+
+        /* Interactive */
+        --primary: #7c84e0;
+        --primary-hover: #9098e8;
+        --primary-active: #6a72ce;
+        --on-primary: #16172a;
+        --link: #9098e8;
+        --link-hover: #aeb4ef;
+        --focus-ring: #9098e8;
+        --secondary: #9cc96a;
+        --secondary-hover: #b0d785;
+
+        /* State */
+        --success: #6bbf6a;
+        --success-soft: #1f3320;
+        --warning: #e0b45c;
+        --warning-soft: #3a2f18;
+        --error: #e0685e;
+        --error-soft: #3a1f1d;
+        --info: #6b9fe0;
+        --info-soft: #1b2a3d;
+
+        /* Borders */
+        --border: #32355a;
+        --border-strong: #424675;
+        --divider: #2a2d4d;
+    }
+}
